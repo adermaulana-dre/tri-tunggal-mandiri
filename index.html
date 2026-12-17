@@ -1,0 +1,712 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRI TUNGGAL MANDIRI — Mitra Pengadaan Barang, Jasa, dan Layanan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e33713ec500c533f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#142B45',
+        'warm-gold': '#B89A62',
+        'off-white': '#F4F5F2',
+        'charcoal': '#303A45',
+        'light-gray': '#E8EBEF',
+        'navy-deep': '#031C36',
+        'navy-800': '#1B314C',
+        'navy-700': '#334863',
+        'gold-dark': '#735B29',
+        'gold-light': '#E3C286',
+        'gold-tint': '#FFEFD6',
+        'primary': '#142B45',
+        'on-primary': '#FFFFFF',
+        'secondary': '#B89A62',
+        'on-secondary': '#142B45',
+        'surface': '#F4F5F2',
+        'surface-container-low': '#FFFFFF',
+        'surface-container': '#E8EBEF',
+        'surface-container-high': '#D9E3F2',
+        'on-surface': '#142B45',
+        'on-surface-variant': '#303A45',
+        'outline': '#555F6B',
+        'outline-variant': '#C4C6CE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '96px',
+        'section-mobile': '64px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.48px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.54px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.36px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.28px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '-0.18px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-deep-navy selection:text-on-primary">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- A. NAVIGATION BAR -->
+    <header id="site-header" class="sticky top-0 z-50 bg-surface border-b border-outline-variant transition-colors duration-state-change ease-state-change">
+      <div class="max-w-7xl mx-auto px-md sm:px-xl lg:px-2xl h-20 flex items-center justify-between gap-lg">
+        <!-- Left: Logo + Company Name -->
+        <a href="#beranda" class="flex items-center gap-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" aria-label="TRI TUNGGAL MANDIRI Beranda">
+          <!-- Minimalist Geometric Tri Tunggal Logo (Icon) -->
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+            <rect x="2" y="26" width="32" height="6" fill="#142B45"></rect>
+            <path d="M2 22L14 10H22L10 22H2Z" fill="#142B45"></path>
+            <path d="M14 22L26 10H34L22 22H14Z" fill="#B89A62"></path>
+            <rect x="2" y="4" width="14" height="4" fill="#B89A62"></rect>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-surface tracking-tight leading-none" data-design-text-token="title-lg">TRI TUNGGAL MANDIRI</span>
+            <span class="font-label text-label-sm text-outline uppercase mt-xs" data-design-text-token="label-sm">Procurement &amp; Business Services</span>
+          </div>
+        </a>
+
+        <!-- Center / Right: Desktop Navigation -->
+        <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-xl">
+          <a href="#beranda" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Beranda</a>
+          <a href="#tentang-kami" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Tentang Kami</a>
+          <a href="#layanan" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Layanan</a>
+          <a href="#keunggulan" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Keunggulan</a>
+          <a href="#kontak" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Kontak</a>
+        </nav>
+
+        <!-- Right: Primary CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-md">
+          <a href="#kontak" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-sm bg-primary text-on-primary px-lg py-sm rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-navy-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span data-design-text-token="label-lg">Hubungi Kami</span>
+          </a>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-11 h-11 bg-surface-container-low text-on-surface border border-outline-variant rounded-sm transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" hidden class="lg:hidden bg-surface-container-low border-t border-outline-variant px-md sm:px-xl py-lg">
+        <nav aria-label="Navigasi seluler" class="flex flex-col gap-md">
+          <a href="#beranda" class="mobile-nav-link font-label text-label-lg text-on-surface py-xs border-b border-outline-variant">Beranda</a>
+          <a href="#tentang-kami" class="mobile-nav-link font-label text-label-lg text-on-surface py-xs border-b border-outline-variant">Tentang Kami</a>
+          <a href="#layanan" class="mobile-nav-link font-label text-label-lg text-on-surface py-xs border-b border-outline-variant">Layanan</a>
+          <a href="#keunggulan" class="mobile-nav-link font-label text-label-lg text-on-surface py-xs border-b border-outline-variant">Keunggulan</a>
+          <a href="#kontak" class="mobile-nav-link font-label text-label-lg text-on-surface py-xs border-b border-outline-variant">Kontak</a>
+          <a href="#kontak" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mobile-nav-link mt-sm inline-flex items-center justify-center gap-sm bg-primary text-on-primary px-lg py-md rounded-sm font-label text-label-lg w-full">
+            <span data-design-text-token="label-lg">Hubungi Kami</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- B. HERO SECTION -->
+      <section id="beranda" class="bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-md sm:px-xl lg:px-2xl py-2xl lg:py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-xl lg:gap-2xl items-center">
+            <!-- Left Column: Copy & CTAs -->
+            <div class="lg:col-span-6 flex flex-col gap-lg">
+              <div class="flex items-center gap-md">
+                <span class="w-8 h-0.5 bg-warm-gold inline-block" aria-hidden="true"></span>
+                <span class="font-label text-label-md text-gold-dark uppercase" data-design-text-token="label-md">
+                  Reliable Procurement. Trusted Partnership.
+                </span>
+              </div>
+
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+                Mitra Pengadaan Barang dan Jasa untuk Kebutuhan Bisnis Anda.
+              </h1>
+
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+                TRI TUNGGAL MANDIRI hadir sebagai mitra pengadaan barang, jasa, dan layanan yang mengutamakan profesionalitas, ketepatan, serta solusi sesuai kebutuhan setiap mitra.
+              </p>
+
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-md pt-sm">
+                <a href="#kontak" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-sm bg-primary text-on-primary px-lg py-md rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-navy-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                  <span data-design-text-token="label-lg">Diskusikan Kebutuhan Anda</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+
+                <a href="#layanan" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm bg-transparent text-primary border border-primary px-lg py-md rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                  <span data-design-text-token="label-lg">Jelajahi Layanan</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Editorial Operational Photography -->
+            <div class="lg:col-span-6">
+              <figure class="border border-outline-variant bg-surface-container-low rounded-sm overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAhGXWTKvRrrxwjmhu-LMgr1_A90sj2G72a0rtZoxKpED8VcRxMCtqQP8VtoIXCD1N5YGXbYL_Y_9MQbF5KKgLVh67aPLXaMcsDqRAvYtNq-LtH1vWNWlGbgUKo39lXJgjnwKQuLrh6dl1eH2lkB9VI4Q6WDNrlDxPvJy2Xx2GIaQpbrefzk1tTK-pQ7Fcs4gXrwv_-Ag3w4nL3rvROByKSSJ214J-WiTIoKUaOYL_lryLckmNjs2hQHA" alt="Tim operasional dan pengadaan memeriksa ketersediaan barang di fasilitas gudang modern" class="w-full aspect-[4/3] object-cover block" data-stitch-original-src="8557deddaa27b7ee===../../images/hero_operations.jpg">
+                <figcaption class="px-lg py-md border-t border-outline-variant flex items-center justify-between gap-md bg-surface-container-low">
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                    Pengadaan Barang, Jasa, dan Solusi Bisnis Terintegrasi
+                  </span>
+                  <span class="font-label text-label-md text-gold-dark uppercase shrink-0" data-design-text-token="label-md">
+                    Jakarta Timur
+                  </span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- C. COMPANY INTRODUCTION -->
+      <section id="tentang-kami" class="bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-md sm:px-xl lg:px-2xl py-2xl lg:py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-xl lg:gap-2xl items-start">
+            <!-- Left Column: Label, Headline & Pull Statement -->
+            <div class="lg:col-span-5 flex flex-col gap-lg">
+              <span class="font-label text-label-md text-gold-dark uppercase" data-design-text-token="label-md">
+                TENTANG KAMI
+              </span>
+
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Membangun Kemitraan Melalui Layanan yang Terpercaya.
+              </h2>
+
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                TRI TUNGGAL MANDIRI merupakan perusahaan yang bergerak di bidang pengadaan barang, jasa, dan layanan. Kami berkomitmen untuk memberikan dukungan pengadaan yang profesional dengan memperhatikan kebutuhan, kualitas, dan efektivitas dalam setiap kerja sama.
+              </p>
+
+              <!-- Distinctive Typographic Statement -->
+              <blockquote class="border-l-2 border-warm-gold pl-lg py-xs mt-sm">
+                <p class="font-headline text-headline-sm text-on-surface text-pretty" data-design-text-token="headline-sm">
+                  “Setiap proses pengadaan kami jalankan dengan akuntabilitas penuh, komunikasi terbuka, dan orientasi pada keberhasilan operasional mitra.”
+                </p>
+              </blockquote>
+            </div>
+
+            <!-- Right Column: Supporting Business Photograph -->
+            <div class="lg:col-span-7">
+              <div class="border border-outline-variant rounded-sm overflow-hidden bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDW0yYm3YdlPxhNcs9AFNgNlIh4D9GboJeykiRAlBxpZ_OMecoNwsPzxRjQklO2bgTsDBVJ3ItmzdtFzM9YVdogZxwyod_Tu3oLk4gq3By81KPBAqGdCbyMi8V_zoHGJ3fzuV2CKccacQ9lMNmrcFmmnZT5dmk7c2fUFRRQeyv5AwTiHkDCmjPJhTbDhfMvgYZoodp8Pn-09uNFy20paxRU82fFKDT4g9_wqYf1iw_iMw4KMGac7QPOcM8j" alt="Diskusi kemitraan bisnis dan perencanaan pengadaan oleh tim profesional TRI TUNGGAL MANDIRI" class="w-full aspect-video object-cover block" data-stitch-original-src="4e2cb7e611ff6bcc===../../images/about_partnership.jpg">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- D. VISION & MISSION (Deep Navy Band) -->
+      <section class="bg-deep-navy text-on-primary">
+        <div class="max-w-7xl mx-auto px-md sm:px-xl lg:px-2xl py-2xl lg:py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-start">
+            <!-- Vision: Prominent Editorial Statement -->
+            <div class="lg:col-span-5 flex flex-col gap-md">
+              <span class="font-label text-label-md text-gold-light uppercase" data-design-text-token="label-md">
+                VISI KAMI
+              </span>
+              <h2 class="font-headline text-headline-md text-on-primary text-balance leading-snug" data-design-text-token="headline-md">
+                “Menjadi mitra pengadaan barang dan jasa yang profesional, terpercaya, serta mampu memberikan nilai tambah bagi setiap mitra bisnis.”
+              </h2>
+              <div class="w-16 h-0.5 bg-warm-gold mt-md" aria-hidden="true"></div>
+            </div>
+
+            <!-- Mission: Structured Numbered List -->
+            <div class="lg:col-span-7 flex flex-col gap-md">
+              <span class="font-label text-label-md text-gold-light uppercase" data-design-text-token="label-md">
+                MISI KAMI
+              </span>
+              <ol class="divide-y divide-navy-700 border-t border-b border-navy-700">
+                <li class="py-lg flex items-baseline gap-lg">
+                  <span class="font-headline text-title-lg text-warm-gold tabular-nums shrink-0" data-design-text-token="title-lg">01</span>
+                  <p class="font-body text-body-lg text-light-gray text-pretty" data-design-text-token="body-lg">
+                    Menyediakan barang dan layanan sesuai kebutuhan mitra.
+                  </p>
+                </li>
+                <li class="py-lg flex items-baseline gap-lg">
+                  <span class="font-headline text-title-lg text-warm-gold tabular-nums shrink-0" data-design-text-token="title-lg">02</span>
+                  <p class="font-body text-body-lg text-light-gray text-pretty" data-design-text-token="body-lg">
+                    Mengutamakan kualitas, ketepatan, dan profesionalitas.
+                  </p>
+                </li>
+                <li class="py-lg flex items-baseline gap-lg">
+                  <span class="font-headline text-title-lg text-warm-gold tabular-nums shrink-0" data-design-text-token="title-lg">03</span>
+                  <p class="font-body text-body-lg text-light-gray text-pretty" data-design-text-token="body-lg">
+                    Membangun hubungan kerja sama yang transparan dan berkelanjutan.
+                  </p>
+                </li>
+                <li class="py-lg flex items-baseline gap-lg">
+                  <span class="font-headline text-title-lg text-warm-gold tabular-nums shrink-0" data-design-text-token="title-lg">04</span>
+                  <p class="font-body text-body-lg text-light-gray text-pretty" data-design-text-token="body-lg">
+                    Memberikan solusi pengadaan yang efektif dan responsif.
+                  </p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- E. OUR SERVICES (Distinct Editorial Visual Treatments) -->
+      <section id="layanan" class="bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-md sm:px-xl lg:px-2xl py-2xl lg:py-section flex flex-col gap-2xl">
+          <!-- Section Header -->
+          <div class="max-w-2xl flex flex-col gap-md">
+            <span class="font-label text-label-md text-gold-dark uppercase" data-design-text-token="label-md">
+              LAYANAN KAMI
+            </span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Solusi Pengadaan untuk Mendukung Kebutuhan Operasional.
+            </h2>
+          </div>
+
+          <!-- Service 01: Image Left + Structured Editorial Panel Right -->
+          <article id="layanan-barang" class="grid grid-cols-1 lg:grid-cols-12 border border-outline-variant bg-surface-container-low rounded-sm overflow-hidden">
+            <div class="lg:col-span-6">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrASAsLHQJPWWiqvMIGAUKwHiqIO1-_jJbe0nHVoNnx-MgVpIkkfDg9RB96AFEMVkuFaGJG0j9hpUwTYKlJNyXIXWIQ6hdC_LVMiu93ISV8Vx8tyX8ZNAAbVs4U1_YtZp_yku74M2gQSp95tMz2Bq5_n2tdeX6mVw_7lKULmqsZVJAlVnWsbrEkEO-yAjfR-sN1C-5YrAEVkZdb4hZMoxb7CFIZi8W4YVUjFAIok62DStT2eaTShAg" alt="Penyediaan dan pengelolaan inventaris barang operasional perusahaan" class="w-full h-full min-h-64 aspect-[4/3] object-cover block" data-stitch-original-src="7dd0804662c4a2a4===../../images/service_goods.jpg">
+            </div>
+            <div class="lg:col-span-6 p-xl lg:p-2xl flex flex-col justify-between gap-lg">
+              <div class="flex flex-col gap-md">
+                <span class="font-label text-label-md text-gold-dark uppercase tabular-nums" data-design-text-token="label-md">
+                  01 — PENGADAAN BARANG
+                </span>
+                <h3 class="font-headline text-headline-sm md:text-headline-md text-on-surface" data-design-text-token="headline-md">
+                  Penyediaan Barang Operasional &amp; Kebutuhan Korporasi
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Penyediaan berbagai kebutuhan barang untuk mendukung aktivitas operasional perusahaan, organisasi, dan institusi.
+                </p>
+              </div>
+              <div class="pt-md border-t border-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-sm">
+                <span class="font-body text-body-sm text-outline" data-design-text-token="body-sm">Kesesuaian spesifikasi &amp; ketepatan distribusi</span>
+                <a href="#kontak" class="font-label text-label-lg text-primary hover:text-gold-dark transition-colors duration-state-change inline-flex items-center gap-xs shrink-0">
+                  <span data-design-text-token="label-lg">Konsultasi</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 02: Reversed Asymmetric Band (Text Left + Image Right) -->
+          <article id="layanan-jasa" class="grid grid-cols-1 lg:grid-cols-12 gap-xl lg:gap-2xl items-center bg-surface-container p-xl lg:p-2xl border border-outline-variant rounded-sm">
+            <div class="lg:col-span-6 flex flex-col gap-md order-2 lg:order-1">
+              <span class="font-label text-label-md text-gold-dark uppercase tabular-nums" data-design-text-token="label-md">
+                02 — PENGADAAN JASA
+              </span>
+              <h3 class="font-headline text-headline-sm md:text-headline-md text-on-surface" data-design-text-token="headline-md">
+                Koordinasi &amp; Penyediaan Layanan Profesional
+              </h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Penyediaan dan koordinasi berbagai kebutuhan jasa dengan memperhatikan standar layanan, kualitas, dan kebutuhan mitra.
+              </p>
+              <div class="pt-sm">
+                <a href="#kontak" class="font-label text-label-lg text-primary hover:text-gold-dark transition-colors duration-state-change inline-flex items-center gap-xs">
+                  <span data-design-text-token="label-lg">Diskusikan Kebutuhan Jasa</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-6 order-1 lg:order-2">
+              <div class="border border-outline-variant rounded-sm overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUYDJ9Hl7ndana2dD-WkWqpaxMN4XCvLPUMqXXYCjU53qsLgT18tbr3LmO-AB2HFUU4zq_2_E7BfRypJTuPDq-YJngob1xXX05ZffFB9Yq1Nz4iqdsbLka3EPysxlTIYZQRLA0V6fZcrKu8uF3lb2zoZus-MBfipF0IlLUPFbZ-S1WibnzslA2BKzR9rK2a0fDw9iwu27n7_rHNYL-bJ_H2LKN6h4SxVcx_1qqfJqOcFK0K9XvlA707Q" alt="Koordinasi tim operasional untuk pengadaan jasa bisnis" class="w-full aspect-[4/3] object-cover block" data-stitch-original-src="b2ae2ea683d0303d===../../images/service_services.jpg">
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 03: Two-Column Architectural Showcase -->
+          <article id="layanan-solusi" class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-stretch">
+            <div class="lg:col-span-7 border border-outline-variant rounded-sm overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQUl5X-lpA6pYfhtwLdy1lyr91KCj09ckz7Ifi9VnuourxfFQIfkVA4NUjTRF_vzPSAX-CkwqASGg2ozlaO18NUVc5jMRp9V42mrO5hxnktnGLX1JIPJxvfwdeho45APSDsjYHgVOj-fb1npgX7HpZdx0IoUeG4XToc4LDV64Z_EvDbP7h0nb8q0gRCXwHuTPSku-FPyNFd-GAguEgi8HmTPXajqaA-9PEdtVVGnqCs1AN3hPyJ9ftfz8v" alt="Sesi konsultasi bisnis dan perencanaan solusi pengadaan" class="w-full h-full min-h-64 aspect-[4/3] object-cover block" data-stitch-original-src="423f3b0ebb03b467===../../images/service_solutions.jpg">
+            </div>
+            <div class="lg:col-span-5 bg-surface-container-low border border-outline-variant rounded-sm p-xl lg:p-2xl flex flex-col justify-between gap-lg">
+              <div class="flex flex-col gap-md">
+                <span class="font-label text-label-md text-gold-dark uppercase tabular-nums" data-design-text-token="label-md">
+                  03 — LAYANAN DAN SOLUSI BISNIS
+                </span>
+                <h3 class="font-headline text-headline-sm md:text-headline-md text-on-surface" data-design-text-token="headline-md">
+                  Dukungan Solusi Terukur Sesuai Tujuan Mitra
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Dukungan layanan dan solusi yang disesuaikan dengan kebutuhan operasional serta tujuan kerja sama setiap mitra.
+                </p>
+              </div>
+              <div class="pt-md border-t border-outline-variant">
+                <a href="#kontak" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm bg-transparent text-primary border border-primary px-lg py-sm rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container w-full sm:w-auto">
+                  <span data-design-text-token="label-lg">Jadwalkan Konsultasi</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- F. WHY CHOOSE US -->
+      <section id="keunggulan" class="bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-md sm:px-xl lg:px-2xl py-2xl lg:py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-xl lg:gap-2xl items-start">
+            <!-- Left Sticky-style Editorial Header -->
+            <div class="lg:col-span-4 flex flex-col gap-md">
+              <span class="font-label text-label-md text-gold-dark uppercase" data-design-text-token="label-md">
+                MENGAPA TRI TUNGGAL MANDIRI
+              </span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Kerja Sama yang Dibangun di Atas Kepercayaan.
+              </h2>
+            </div>
+
+            <!-- Right 2x2 Editorial Typographic Grid -->
+            <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-x-xl gap-y-2xl">
+              <div class="border-t-2 border-primary pt-lg flex flex-col gap-sm">
+                <span class="font-label text-label-md text-gold-dark uppercase tabular-nums" data-design-text-token="label-md">01</span>
+                <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Profesionalitas</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Menjalankan setiap proses kerja sama dengan sikap profesional dan bertanggung jawab.
+                </p>
+              </div>
+
+              <div class="border-t-2 border-primary pt-lg flex flex-col gap-sm">
+                <span class="font-label text-label-md text-gold-dark uppercase tabular-nums" data-design-text-token="label-md">02</span>
+                <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Kualitas</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Memperhatikan kualitas barang dan layanan sesuai kebutuhan yang disepakati.
+                </p>
+              </div>
+
+              <div class="border-t-2 border-primary pt-lg flex flex-col gap-sm">
+                <span class="font-label text-label-md text-gold-dark uppercase tabular-nums" data-design-text-token="label-md">03</span>
+                <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Responsivitas</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Mengutamakan komunikasi dan respons yang baik dalam memenuhi kebutuhan mitra.
+                </p>
+              </div>
+
+              <div class="border-t-2 border-primary pt-lg flex flex-col gap-sm">
+                <span class="font-label text-label-md text-gold-dark uppercase tabular-nums" data-design-text-token="label-md">04</span>
+                <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Kemitraan</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Membangun hubungan kerja sama yang saling mendukung dan berkelanjutan.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- G. BUSINESS APPROACH / OUR PROCESS -->
+      <section class="bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-md sm:px-xl lg:px-2xl py-2xl lg:py-section">
+          <div class="max-w-2xl flex flex-col gap-md mb-2xl">
+            <span class="font-label text-label-md text-gold-dark uppercase" data-design-text-token="label-md">
+              PENDEKATAN KERJA
+            </span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Proses Kerja Sama yang Jelas dan Terarah.
+            </h2>
+          </div>
+
+          <!-- Horizontal Timeline on Desktop / Vertical Timeline on Mobile -->
+          <div class="relative">
+            <!-- Desktop Horizontal Connecting Line -->
+            <div class="hidden lg:block absolute top-5 left-0 right-0 h-px bg-outline-variant" aria-hidden="true"></div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-xl lg:gap-lg border-l border-outline-variant lg:border-l-0 pl-lg lg:pl-0">
+              <!-- Step 01 -->
+              <div class="relative flex flex-col gap-md">
+                <div class="flex items-center gap-md">
+                  <span class="relative z-10 inline-flex items-center justify-center w-10 h-10 bg-deep-navy text-on-primary font-headline text-label-lg tabular-nums rounded-sm">01</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">
+                  Konsultasi Kebutuhan
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Memahami kebutuhan dan spesifikasi dari mitra.
+                </p>
+              </div>
+
+              <!-- Step 02 -->
+              <div class="relative flex flex-col gap-md">
+                <div class="flex items-center gap-md">
+                  <span class="relative z-10 inline-flex items-center justify-center w-10 h-10 bg-deep-navy text-on-primary font-headline text-label-lg tabular-nums rounded-sm">02</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">
+                  Identifikasi Solusi
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Mengidentifikasi barang atau layanan yang sesuai.
+                </p>
+              </div>
+
+              <!-- Step 03 -->
+              <div class="relative flex flex-col gap-md">
+                <div class="flex items-center gap-md">
+                  <span class="relative z-10 inline-flex items-center justify-center w-10 h-10 bg-deep-navy text-on-primary font-headline text-label-lg tabular-nums rounded-sm">03</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">
+                  Pelaksanaan Pengadaan
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Melaksanakan proses pengadaan berdasarkan kesepakatan.
+                </p>
+              </div>
+
+              <!-- Step 04 -->
+              <div class="relative flex flex-col gap-md">
+                <div class="flex items-center gap-md">
+                  <span class="relative z-10 inline-flex items-center justify-center w-10 h-10 bg-warm-gold text-on-secondary font-headline text-label-lg tabular-nums rounded-sm">04</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">
+                  Penyelesaian dan Evaluasi
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Memastikan kebutuhan terpenuhi dan menjaga kualitas hubungan kerja sama.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- H. CONTACT / CALL TO ACTION -->
+      <section id="kontak" class="bg-deep-navy text-on-primary">
+        <div class="max-w-7xl mx-auto px-md sm:px-xl lg:px-2xl py-2xl lg:py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-start">
+            <!-- Left Column: CTA Headline & Actions -->
+            <div class="lg:col-span-6 flex flex-col gap-lg">
+              <span class="font-label text-label-md text-gold-light uppercase" data-design-text-token="label-md">
+                KONTAK &amp; LOKASI
+              </span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance" data-design-text-token="headline-lg">
+                Siap Menjadi Mitra Pengadaan Anda?
+              </h2>
+              <p class="font-body text-body-lg text-light-gray text-pretty max-w-prose" data-design-text-token="body-lg">
+                Hubungi TRI TUNGGAL MANDIRI untuk mendiskusikan kebutuhan pengadaan barang, jasa, dan layanan bagi bisnis atau organisasi Anda.
+              </p>
+
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-md pt-sm">
+                <a href="#whatsapp-placeholder" id="whatsapp-cta-btn" class="inline-flex items-center justify-center gap-sm bg-warm-gold text-on-secondary px-lg py-md rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-gold-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-warm-gold">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">Hubungi Kami</span>
+                </a>
+
+                <a href="#lokasi-peta" class="inline-flex items-center justify-center gap-sm bg-transparent text-on-primary border border-navy-700 px-lg py-md rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-navy-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="label-lg">Lihat Lokasi Kami</span>
+                </a>
+              </div>
+
+              <!-- Honest Integration Status Note -->
+              <p id="whatsapp-status-note" class="font-body text-body-sm text-light-gray border-l-2 border-warm-gold pl-md" data-design-text-token="body-sm">
+                Integrasi WhatsApp Bisnis siap dihubungkan setelah nomor resmi perusahaan dikonfirmasi.
+              </p>
+            </div>
+
+            <!-- Right Column: Structured Contact Info & Map Placeholder -->
+            <div class="lg:col-span-6 flex flex-col gap-lg">
+              <div class="bg-navy-800 border border-navy-700 rounded-sm p-xl flex flex-col gap-lg">
+                <div>
+                  <h3 class="font-headline text-title-lg text-on-primary mb-xs" data-design-text-token="title-lg">
+                    TRI TUNGGAL MANDIRI
+                  </h3>
+                  <p class="font-body text-body-md text-light-gray text-pretty" data-design-text-token="body-md">
+                    Jl. Pembina I No.2, RT.3/RW.2, Cipinang Muara, Kecamatan Jatinegara, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13420, Indonesia.
+                  </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-md pt-md border-t border-navy-700">
+                  <div class="flex flex-col gap-xs">
+                    <span class="font-label text-label-md text-gold-light uppercase" data-design-text-token="label-md">Telepon</span>
+                    <span class="font-body text-body-sm text-light-gray" data-design-text-token="body-sm">[Placeholder — akan diperbarui]</span>
+                  </div>
+                  <div class="flex flex-col gap-xs">
+                    <span class="font-label text-label-md text-gold-light uppercase" data-design-text-token="label-md">Email</span>
+                    <span class="font-body text-body-sm text-light-gray" data-design-text-token="body-sm">[Placeholder — akan diperbarui]</span>
+                  </div>
+                </div>
+
+                <!-- Google Maps Integration Placeholder -->
+                <div id="lokasi-peta" class="bg-navy-deep border border-navy-700 rounded-sm p-lg flex flex-col sm:flex-row sm:items-center justify-between gap-md">
+                  <div class="flex items-start gap-md">
+                    <span class="material-symbols-outlined text-warm-gold text-headline-sm shrink-0" aria-hidden="true">map</span>
+                    <div class="flex flex-col gap-xs">
+                      <span class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">Peta Lokasi Google Maps</span>
+                      <span class="font-body text-body-sm text-light-gray" data-design-text-token="body-sm">
+                        Cipinang Muara, Jatinegara, Jakarta Timur 13420 (Placeholder integrasi peta)
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- I. FOOTER -->
+    <footer class="bg-navy-deep text-on-primary border-t border-navy-700">
+      <div class="max-w-7xl mx-auto px-md sm:px-xl lg:px-2xl py-2xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-xl lg:gap-2xl pb-2xl border-b border-navy-700">
+          <!-- Brand Column -->
+          <div class="lg:col-span-4 flex flex-col gap-md">
+            <div class="flex items-center gap-md">
+              <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+                <rect x="2" y="26" width="32" height="6" fill="#F4F5F2"></rect>
+                <path d="M2 22L14 10H22L10 22H2Z" fill="#F4F5F2"></path>
+                <path d="M14 22L26 10H34L22 22H14Z" fill="#B89A62"></path>
+                <rect x="2" y="4" width="14" height="4" fill="#B89A62"></rect>
+              </svg>
+              <span class="font-headline text-title-lg text-on-primary tracking-tight" data-design-text-token="title-lg">TRI TUNGGAL MANDIRI</span>
+            </div>
+            <p class="font-body text-body-sm text-light-gray text-pretty max-w-sm" data-design-text-token="body-sm">
+              Mitra pengadaan barang, jasa, dan solusi bisnis terpercaya untuk perusahaan, organisasi, dan institusi di Indonesia.
+            </p>
+          </div>
+
+          <!-- Navigation Links -->
+          <div class="lg:col-span-2 flex flex-col gap-sm">
+            <h3 class="font-label text-label-md text-gold-light uppercase mb-xs" data-design-text-token="label-md">Navigasi</h3>
+            <a href="#beranda" class="font-body text-body-sm text-light-gray hover:text-on-primary transition-colors duration-state-change">Beranda</a>
+            <a href="#tentang-kami" class="font-body text-body-sm text-light-gray hover:text-on-primary transition-colors duration-state-change">Tentang Kami</a>
+            <a href="#layanan" class="font-body text-body-sm text-light-gray hover:text-on-primary transition-colors duration-state-change">Layanan</a>
+            <a href="#keunggulan" class="font-body text-body-sm text-light-gray hover:text-on-primary transition-colors duration-state-change">Keunggulan</a>
+            <a href="#kontak" class="font-body text-body-sm text-light-gray hover:text-on-primary transition-colors duration-state-change">Kontak</a>
+          </div>
+
+          <!-- Service Links -->
+          <div class="lg:col-span-3 flex flex-col gap-sm">
+            <h3 class="font-label text-label-md text-gold-light uppercase mb-xs" data-design-text-token="label-md">Layanan</h3>
+            <a href="#layanan-barang" class="font-body text-body-sm text-light-gray hover:text-on-primary transition-colors duration-state-change">Pengadaan Barang</a>
+            <a href="#layanan-jasa" class="font-body text-body-sm text-light-gray hover:text-on-primary transition-colors duration-state-change">Pengadaan Jasa</a>
+            <a href="#layanan-solusi" class="font-body text-body-sm text-light-gray hover:text-on-primary transition-colors duration-state-change">Layanan dan Solusi Bisnis</a>
+          </div>
+
+          <!-- Address Column -->
+          <div class="lg:col-span-3 flex flex-col gap-sm">
+            <h3 class="font-label text-label-md text-gold-light uppercase mb-xs" data-design-text-token="label-md">Alamat Kantor</h3>
+            <address class="not-italic font-body text-body-sm text-light-gray text-pretty" data-design-text-token="body-sm">
+              Jl. Pembina I No.2, RT.3/RW.2, Cipinang Muara, Kecamatan Jatinegara, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13420, Indonesia.
+            </address>
+          </div>
+        </div>
+
+        <div class="pt-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-md">
+          <p class="font-body text-body-sm text-light-gray" data-design-text-token="body-sm">
+            © 2026 TRI TUNGGAL MANDIRI. All Rights Reserved.
+          </p>
+          <span class="font-label text-label-md text-gold-light uppercase" data-design-text-token="label-md">
+            Reliable Procurement. Trusted Partnership.
+          </span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const toggleBtn = document.getElementById('mobile-menu-toggle');
+      const drawer = document.getElementById('mobile-nav-drawer');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (toggleBtn && drawer && menuIcon) {
+        toggleBtn.addEventListener('click', function () {
+          const isOpen = !drawer.hasAttribute('hidden');
+          if (isOpen) {
+            drawer.setAttribute('hidden', '');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          } else {
+            drawer.removeAttribute('hidden');
+            toggleBtn.setAttribute('aria-expanded', 'true');
+            menuIcon.textContent = 'close';
+          }
+        });
+
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            drawer.setAttribute('hidden', '');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          });
+        });
+      }
+
+      const whatsappBtn = document.getElementById('whatsapp-cta-btn');
+      const whatsappNote = document.getElementById('whatsapp-status-note');
+      if (whatsappBtn && whatsappNote) {
+        whatsappBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          whatsappNote.textContent = 'Integrasi WhatsApp Bisnis belum dikonfigurasi. Silakan perbarui nomor WhatsApp resmi TRI TUNGGAL MANDIRI pada tahap implementasi.';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
